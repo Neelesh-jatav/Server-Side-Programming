@@ -1,4 +1,4 @@
-# Server-Side-Programming-Sem-VI
+# Server-Side-Programming
 
 ## Git Commands Quick Reference 📘
 
